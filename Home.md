@@ -23,10 +23,10 @@
 | [Sinclair QL](https://github.com/MiSTer-devel/QL_MiSTer)|[QL_20171031.rbf](https://github.com/MiSTer-devel/QL_MiSTer/blob/master/releases/QL_20171031.rbf)|QL|[boot.rom](https://github.com/MiSTer-devel/QL_MiSTer/blob/master/releases/boot.rom)[GamesCart.mdv](https://github.com/MiSTer-devel/QL_MiSTer/blob/master/releases/GamesCart.mdv)[crazy.mdv](https://github.com/MiSTer-devel/QL_MiSTer/blob/master/releases/crazy.mdv)
 | [Specialist/MX](https://github.com/MiSTer-devel/Specialist_MiSTer)|[Specialist_20170712.rbf](https://github.com/MiSTer-devel/Specialist_MiSTer/blob/master/releases/Specialist_20170712.rbf)|SPMX|
 | [TurboGrafx 16 / PC Engine](https://github.com/MiSTer-devel/TurboGrafx16_MiSTer)|[TurboGrafx16_20171025.rbf](https://github.com/MiSTer-devel/TurboGrafx16_MiSTer/blob/master/releases/TurboGrafx16_20171025.rbf)|TGFX16|
-| [Vector 06C](https://github.com/MiSTer-devel/Vector-06C_MiSTer)|
-| [X68000](https://github.com/MiSTer-devel/X68000_MiSTer)
-| [ZX Spectrum](https://github.com/MiSTer-devel/ZX-Spectrum_MISTer)
-| [Alibaba and 40 Thieves](https://github.com/MiSTer-devel/Arcade-Alibaba_MiSTer)
+| [Vector 06C](https://github.com/MiSTer-devel/Vector-06C_MiSTer)|[Vector-06C_20170712.rbf](https://github.com/MiSTer-devel/Vector-06C_MiSTer/blob/master/releases/Vector-06C_20170712.rbf)|VECTOR06|
+| [X68000](https://github.com/MiSTer-devel/X68000_MiSTer)|[X68000_20171103.rbf](https://github.com/MiSTer-devel/X68000_MiSTer/blob/master/releases/X68000_20171103.rbf)|X68000|[x68000.rom](https://github.com/MiSTer-devel/X68000_MiSTer/blob/master/releases/x68000.rom)
+| [ZX Spectrum](https://github.com/MiSTer-devel/ZX-Spectrum_MISTer)|[zxspectrum_20180101.rbf](https://github.com/MiSTer-devel/ZX-Spectrum_MISTer/blob/master/releases/zxspectrum_20180101.rbf)|SPECTRUM|
+| [Alibaba and 40 Thieves](https://github.com/MiSTer-devel/Arcade-Alibaba_MiSTer)|[Arcade-Alibaba_20171125.rbf](https://github.com/MiSTer-devel/Arcade-Alibaba_MiSTer/blob/master/releases/Arcade-Alibaba_20171125.rbf)||
 | [Amidar](https://github.com/MiSTer-devel/Arcade-Amidar_MiSTer)
 | [Bagman](https://github.com/MiSTer-devel/Arcade-Bagman_MiSTer)
 | [Black Hole](https://github.com/MiSTer-devel/Arcade-BlackHole_MiSTer)
