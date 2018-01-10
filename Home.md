@@ -70,5 +70,5 @@
 | [Van-Van Car](https://github.com/MiSTer-devel/Arcade-VanVanCar_MiSTer)
 | [Woodpecker](https://github.com/MiSTer-devel/Arcade-Woodpecker_MiSTer)
 | [Xevious](https://github.com/MiSTer-devel/Arcade-Xevious_MiSTer)
-| [SDRAM board test](https://github.com/MiSTer-devel/MemTest_MiSTer)
+| [SDRAM board test](https://github.com/MiSTer-devel/MemTest_MiSTer)|[memtest_060MHz.rbf](https://github.com/MiSTer-devel/MemTest_MiSTer/blob/master/releases/memtest_060MHz.rbf)[memtest_140MHz.rbf](https://github.com/MiSTer-devel/MemTest_MiSTer/blob/master/releases/memtest_140MHz.rbf)
 
