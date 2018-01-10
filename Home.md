@@ -7,23 +7,23 @@
 | [Apogee](https://github.com/MiSTer-devel/Apogee_MiSTer)|[Apogee_20171010.rbf](https://github.com/MiSTer-devel/Apogee_MiSTer/blob/master/releases/Apogee_20171010.rbf)| apogee
 | [Apple II+](https://github.com/MiSTer-devel/Apple-II_MiSTer)| [Apple-II_20171104.rbf](https://github.com/MiSTer-devel/Apple-II_MiSTer/blob/master/releases/Apple-II_20171104.rbf)|Apple-II |
 | [Apple Macintosh Plus](https://github.com/MiSTer-devel/MacPlus_MiSTer)|[MacPlus_20171022](https://github.com/MiSTer-devel/MacPlus_MiSTer/blob/master/releases/MacPlus_20171022.rbf)|MacPlus|-|[boot.rom](https://github.com/MiSTer-devel/MacPlus_MiSTer/blob/master/releases/boot.rom)
-| [Atari 800XL](https://github.com/MiSTer-devel/Atari800_MiSTer)
-| [Atari 5200](https://github.com/MiSTer-devel/Atari800_MiSTer)
-| [Atari 2600](https://github.com/MiSTer-devel/Atari2600_MiSTer)
-| [BK0011M](https://github.com/MiSTer-devel/BK0011M_MiSTer)
-| [ColecoVision](https://github.com/MiSTer-devel/ColecoVision_MiSTer)
-| [Commodore 64](https://github.com/MiSTer-devel/C64_MiSTer)
-| [Commodore PET](https://github.com/MiSTer-devel/PET2001_MiSTer)
-| [Gameboy](https://github.com/MiSTer-devel/Gameboy_MiSTer)
-| [MSX](https://github.com/MiSTer-devel/MSX_MiSTer)
-| [NES](https://github.com/MiSTer-devel/NES_MiSTer)
-| [SAM Coupe](https://github.com/MiSTer-devel/SAM-Coupe_MiSTer)
-| [Sega Genesis/Megadrive](https://github.com/MiSTer-devel/FpgaGen_MiSTer)
-| [Sega Master System](https://github.com/MiSTer-devel/SMS_MiSTer)
-| [Sinclair QL](https://github.com/MiSTer-devel/QL_MiSTer)
-| [Specialist/MX](https://github.com/MiSTer-devel/Specialist_MiSTer)
-| [TurboGrafx 16 / PC Engine](https://github.com/MiSTer-devel/TurboGrafx16_MiSTer)
-| [Vector 06C](https://github.com/MiSTer-devel/Vector-06C_MiSTer)
+| [Atari 800XL](https://github.com/MiSTer-devel/Atari800_MiSTer)|[Atari800_20171009.rbf](https://github.com/MiSTer-devel/Atari800_MiSTer/blob/master/releases/Atari800_20171009.rbf)
+| [Atari 5200](https://github.com/MiSTer-devel/Atari800_MiSTer)|[Atari5200_20171009.rbf])https://github.com/MiSTer-devel/Atari800_MiSTer/blob/master/releases/Atari5200_20171009.rbf)|
+| [Atari 2600](https://github.com/MiSTer-devel/Atari2600_MiSTer)|[Atari2600_20171011.rbf](https://github.com/MiSTer-devel/Atari2600_MiSTer/blob/master/releases/Atari2600_20171011.rbf)|Atari2600||
+| [BK0011M](https://github.com/MiSTer-devel/BK0011M_MiSTer)|[BK0011M_20180101.rbf](https://github.com/MiSTer-devel/BK0011M_MiSTer/blob/master/releases/BK0011M_20180101.rbf)|BK0011M|[ANDOS330.DSK](https://github.com/MiSTer-devel/BK0011M_MiSTer/blob/master/extra/ANDOS330.DSK)[CSIDOS_330.DSK](https://github.com/MiSTer-devel/BK0011M_MiSTer/blob/master/extra/CSIDOS_330.DSK)[CSIDOS_332MIR.DSK](https://github.com/MiSTer-devel/BK0011M_MiSTer/blob/master/extra/CSIDOS_332MIR.DSK)
+| [ColecoVision](https://github.com/MiSTer-devel/ColecoVision_MiSTer)|[ColecoVision_20171105.rbf](https://github.com/MiSTer-devel/ColecoVision_MiSTer/blob/master/releases/ColecoVision_20171105.rbf)|Coleco|
+| [Commodore 64](https://github.com/MiSTer-devel/C64_MiSTer)|[C64_20180102.rbf](https://github.com/MiSTer-devel/C64_MiSTer/blob/master/releases/C64_20180102.rbf)|c64|
+| [Commodore PET](https://github.com/MiSTer-devel/PET2001_MiSTer)|[PET2001_20171026.rbf](https://github.com/MiSTer-devel/PET2001_MiSTer/blob/master/releases/PET2001_20171026.rbf)|PET2001|
+| [Gameboy](https://github.com/MiSTer-devel/Gameboy_MiSTer)|[Gameboy_20171203.rbf](https://github.com/MiSTer-devel/Gameboy_MiSTer/blob/master/releases/Gameboy_20171203.rbf)|gameboy|
+| [MSX](https://github.com/MiSTer-devel/MSX_MiSTer)|[MSX_20171031.rbf](https://github.com/MiSTer-devel/MSX_MiSTer/blob/master/releases/MSX_20171031.rbf)|
+| [NES](https://github.com/MiSTer-devel/NES_MiSTer)|[NES_20170712.rbf](https://github.com/MiSTer-devel/NES_MiSTer/blob/master/releases/NES_20170712.rbf)|NES|
+| [SAM Coupe](https://github.com/MiSTer-devel/SAM-Coupe_MiSTer)|[SAMCoupe_20170712.rbf](https://github.com/MiSTer-devel/SAM-Coupe_MiSTer/blob/master/releases/SAMCoupe_20170712.rbf)|SAMCOUPE|
+| [Sega Genesis/Megadrive](https://github.com/MiSTer-devel/FpgaGen_MiSTer)|[FpgaGen_20170712.rbf](https://github.com/MiSTer-devel/FpgaGen_MiSTer/blob/master/releases/FpgaGen_20170712.rbf)|FPGAGEN|
+| [Sega Master System](https://github.com/MiSTer-devel/SMS_MiSTer)|[SMS_20171002.rbf](https://github.com/MiSTer-devel/SMS_MiSTer/blob/master/releases/SMS_20171002.rbf)|SMS|
+| [Sinclair QL](https://github.com/MiSTer-devel/QL_MiSTer)|[QL_20171031.rbf](https://github.com/MiSTer-devel/QL_MiSTer/blob/master/releases/QL_20171031.rbf)|QL|[boot.rom](https://github.com/MiSTer-devel/QL_MiSTer/blob/master/releases/boot.rom)[GamesCart.mdv](https://github.com/MiSTer-devel/QL_MiSTer/blob/master/releases/GamesCart.mdv)[crazy.mdv](https://github.com/MiSTer-devel/QL_MiSTer/blob/master/releases/crazy.mdv)
+| [Specialist/MX](https://github.com/MiSTer-devel/Specialist_MiSTer)|[Specialist_20170712.rbf](https://github.com/MiSTer-devel/Specialist_MiSTer/blob/master/releases/Specialist_20170712.rbf)|SPMX|
+| [TurboGrafx 16 / PC Engine](https://github.com/MiSTer-devel/TurboGrafx16_MiSTer)|[TurboGrafx16_20171025.rbf](https://github.com/MiSTer-devel/TurboGrafx16_MiSTer/blob/master/releases/TurboGrafx16_20171025.rbf)|TGFX16|
+| [Vector 06C](https://github.com/MiSTer-devel/Vector-06C_MiSTer)|
 | [X68000](https://github.com/MiSTer-devel/X68000_MiSTer)
 | [ZX Spectrum](https://github.com/MiSTer-devel/ZX-Spectrum_MISTer)
 | [Alibaba and 40 Thieves](https://github.com/MiSTer-devel/Arcade-Alibaba_MiSTer)
