@@ -2,7 +2,7 @@
 |:---:|:---:|:---:|:---:|:---:|:---:|
 |[Boot Menu](https://github.com/MiSTer-devel/Menu_MiSTer)|[menu_20171229.rbf](https://github.com/MiSTer-devel/Menu_MiSTer/blob/master/releases/menu_20171229.rbf)|-|-|-|-|
 |[Acorn Archimedes](https://github.com/MiSTer-devel/Archie_MiSTer)|[Archie_20171016.rbf](https://github.com/MiSTer-devel/Archie_MiSTer/blob/master/releases/Archie_20171016.rbf)|archie|-|[riscos.rom](https://github.com/MiSTer-devel/Archie_MiSTer/blob/master/releases/riscos.rom)|-|
-|[Amiga](https://github.com/MiSTer-devel/Minimig-AGA_MiSTer)|[Minimig_20171229.rbf](https://github.com/MiSTer-devel/Minimig-AGA_MiSTer/blob/MiSTer/releases/Minimig_20171229.rbf)|
+|[Amiga](https://github.com/MiSTer-devel/Minimig-AGA_MiSTer)|[Minimig_20171229.rbf](https://github.com/MiSTer-devel/Minimig-AGA_MiSTer/blob/MiSTer/releases/Minimig_20171229.rbf)|amiga|
 |[ao486](https://github.com/MiSTer-devel/ao486_MiSTer)|[ao486_20180101.rbf](https://github.com/MiSTer-devel/ao486_MiSTer/blob/master/releases/ao486_20180101.rbf)|ao486|-|[boot0.rom](https://github.com/MiSTer-devel/ao486_MiSTer/blob/master/releases/bios/boot0.rom) [boot1.rom](https://github.com/MiSTer-devel/ao486_MiSTer/blob/master/releases/bios/boot1.rom)
 | [Apogee](https://github.com/MiSTer-devel/Apogee_MiSTer)|[Apogee_20171010.rbf](https://github.com/MiSTer-devel/Apogee_MiSTer/blob/master/releases/Apogee_20171010.rbf)| apogee
 | [Apple II+](https://github.com/MiSTer-devel/Apple-II_MiSTer)| [Apple-II_20171104.rbf](https://github.com/MiSTer-devel/Apple-II_MiSTer/blob/master/releases/Apple-II_20171104.rbf)|Apple-II |
@@ -24,6 +24,7 @@
 | [Specialist/MX](https://github.com/MiSTer-devel/Specialist_MiSTer)|[Specialist_20170712.rbf](https://github.com/MiSTer-devel/Specialist_MiSTer/blob/master/releases/Specialist_20170712.rbf)|SPMX|
 | [TurboGrafx 16 / PC Engine](https://github.com/MiSTer-devel/TurboGrafx16_MiSTer)|[TurboGrafx16_20171025.rbf](https://github.com/MiSTer-devel/TurboGrafx16_MiSTer/blob/master/releases/TurboGrafx16_20171025.rbf)|TGFX16|
 | [Vector 06C](https://github.com/MiSTer-devel/Vector-06C_MiSTer)|[Vector-06C_20170712.rbf](https://github.com/MiSTer-devel/Vector-06C_MiSTer/blob/master/releases/Vector-06C_20170712.rbf)|VECTOR06|
+| [Vectrex](http://temlib.org/pub/mister/)|[Vectrex_43.rbf](http://temlib.org/pub/mister/Vectrex_43.rbf)| vectrex|
 | [X68000](https://github.com/MiSTer-devel/X68000_MiSTer)|[X68000_20171103.rbf](https://github.com/MiSTer-devel/X68000_MiSTer/blob/master/releases/X68000_20171103.rbf)|X68000||[x68000.rom](https://github.com/MiSTer-devel/X68000_MiSTer/blob/master/releases/x68000.rom)
 | [ZX Spectrum](https://github.com/MiSTer-devel/ZX-Spectrum_MISTer)|[zxspectrum_20180101.rbf](https://github.com/MiSTer-devel/ZX-Spectrum_MISTer/blob/master/releases/zxspectrum_20180101.rbf)|SPECTRUM|
 | [Alibaba and 40 Thieves](https://github.com/MiSTer-devel/Arcade-Alibaba_MiSTer)|[Arcade-Alibaba_20171125.rbf](https://github.com/MiSTer-devel/Arcade-Alibaba_MiSTer/blob/master/releases/Arcade-Alibaba_20171125.rbf)||
